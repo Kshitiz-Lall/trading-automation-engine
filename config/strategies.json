@@ -1,0 +1,182 @@
+[
+  {
+    "strategy_id": "S1",
+    "instrument": "NIFTY",
+    "entry_condition": "price > 20100",
+    "exit_condition": "price < 20050 OR time >= 15:20",
+    "quantity": 50,
+    "max_loss": 2000,
+    "max_profit": 3000
+  },
+  {
+    "strategy_id": "S2",
+    "instrument": "NIFTY",
+    "entry_condition": "price > 20150",
+    "exit_condition": "price < 20100",
+    "quantity": 25,
+    "max_loss": 1000,
+    "max_profit": 2000
+  },
+  {
+    "strategy_id": "S3",
+    "instrument": "BANKNIFTY",
+    "entry_condition": "price > 45000",
+    "exit_condition": "price < 44500 OR time >= 15:15",
+    "quantity": 15,
+    "max_loss": 5000,
+    "max_profit": 10000
+  },
+  {
+    "strategy_id": "S4",
+    "instrument": "NIFTY",
+    "entry_condition": "price < 20000",
+    "exit_condition": "price > 20100",
+    "quantity": 100,
+    "max_loss": 3000,
+    "max_profit": 5000
+  },
+  {
+    "strategy_id": "S5",
+    "instrument": "BANKNIFTY",
+    "entry_condition": "price < 44000",
+    "exit_condition": "price > 45000",
+    "quantity": 20,
+    "max_loss": 8000,
+    "max_profit": 15000
+  },
+  {
+    "strategy_id": "S6",
+    "instrument": "NIFTY",
+    "entry_condition": "price >= 20050 AND price <= 20150",
+    "exit_condition": "price < 20000 OR price > 20200",
+    "quantity": 75,
+    "max_loss": 2500,
+    "max_profit": 4000
+  },
+  {
+    "strategy_id": "S7",
+    "instrument": "BANKNIFTY",
+    "entry_condition": "price >= 44500 AND price <= 45500",
+    "exit_condition": "price < 44000 OR price > 46000",
+    "quantity": 30,
+    "max_loss": 6000,
+    "max_profit": 12000
+  },
+  {
+    "strategy_id": "S8",
+    "instrument": "NIFTY",
+    "entry_condition": "price > 20200 AND time >= 10:00",
+    "exit_condition": "price < 20150 OR time >= 14:30",
+    "quantity": 40,
+    "max_loss": 1500,
+    "max_profit": 3500
+  },
+  {
+    "strategy_id": "S9",
+    "instrument": "FINNIFTY",
+    "entry_condition": "price > 19500",
+    "exit_condition": "price < 19400 OR time >= 15:00",
+    "quantity": 60,
+    "max_loss": 3000,
+    "max_profit": 6000
+  },
+  {
+    "strategy_id": "S10",
+    "instrument": "FINNIFTY",
+    "entry_condition": "price < 19400",
+    "exit_condition": "price > 19600",
+    "quantity": 50,
+    "max_loss": 4000,
+    "max_profit": 8000
+  },
+  {
+    "strategy_id": "S11",
+    "instrument": "NIFTY",
+    "entry_condition": "price < 19900 AND time >= 09:30",
+    "exit_condition": "price > 20000 OR time >= 15:00",
+    "quantity": 80,
+    "max_loss": 3500,
+    "max_profit": 7000
+  },
+  {
+    "strategy_id": "S12",
+    "instrument": "BANKNIFTY",
+    "entry_condition": "price > 46000",
+    "exit_condition": "price < 45500 OR time >= 15:10",
+    "quantity": 10,
+    "max_loss": 4500,
+    "max_profit": 9000
+  },
+  {
+    "strategy_id": "S13",
+    "instrument": "FINNIFTY",
+    "entry_condition": "price >= 19300 AND price <= 19700",
+    "exit_condition": "price < 19200 OR price > 19800",
+    "quantity": 45,
+    "max_loss": 2800,
+    "max_profit": 5500
+  },
+  {
+    "strategy_id": "S14",
+    "instrument": "NIFTY",
+    "entry_condition": "price > 19950 AND time >= 11:00",
+    "exit_condition": "price < 19900 OR time >= 14:00",
+    "quantity": 35,
+    "max_loss": 1800,
+    "max_profit": 3200
+  },
+  {
+    "strategy_id": "S15",
+    "instrument": "BANKNIFTY",
+    "entry_condition": "price < 44800 AND time >= 10:30",
+    "exit_condition": "price > 45200 OR time >= 14:45",
+    "quantity": 25,
+    "max_loss": 5500,
+    "max_profit": 11000
+  },
+  {
+    "strategy_id": "S16",
+    "instrument": "FINNIFTY",
+    "entry_condition": "price > 19600 AND time >= 12:00",
+    "exit_condition": "price < 19500 OR time >= 15:15",
+    "quantity": 55,
+    "max_loss": 3200,
+    "max_profit": 6500
+  },
+  {
+    "strategy_id": "S17",
+    "instrument": "NIFTY",
+    "entry_condition": "price >= 20000 AND price <= 20100",
+    "exit_condition": "price < 19950 OR price > 20150",
+    "quantity": 65,
+    "max_loss": 2200,
+    "max_profit": 4500
+  },
+  {
+    "strategy_id": "S18",
+    "instrument": "BANKNIFTY",
+    "entry_condition": "price >= 45200 AND price <= 45800",
+    "exit_condition": "price < 45000 OR price > 46000",
+    "quantity": 20,
+    "max_loss": 4800,
+    "max_profit": 9500
+  },
+  {
+    "strategy_id": "S19",
+    "instrument": "FINNIFTY",
+    "entry_condition": "price < 19300 AND time >= 09:45",
+    "exit_condition": "price > 19500 OR time >= 14:30",
+    "quantity": 70,
+    "max_loss": 3800,
+    "max_profit": 7500
+  },
+  {
+    "strategy_id": "S20",
+    "instrument": "NIFTY",
+    "entry_condition": "price > 20080 AND time >= 13:00",
+    "exit_condition": "price < 20040 OR time >= 15:18",
+    "quantity": 90,
+    "max_loss": 2600,
+    "max_profit": 5200
+  }
+]
